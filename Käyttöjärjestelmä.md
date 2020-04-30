@@ -34,4 +34,10 @@ Install the latest version of Webmin by typing:
 dnf install webmin
 ```
 
-## 
+## Firewall
+
+Installed GUI into buildin-firewall.
+
+Opened ports 80 for web-server.
+Opened ports 10000 for WebMin.
+
