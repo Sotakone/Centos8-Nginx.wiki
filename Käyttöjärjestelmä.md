@@ -41,11 +41,6 @@ Installed GUI into buildin-firewall.
 dnf install firewall-config
 ```
 
-```
-Opened ports tcp/80 for web-server.
-
-Opened ports tcp/10000 for WebMin.
-```
 | Protocol | Source | Target | Rule |
 |---|---|---|---|
 | tcp 80 | any | 192.168.196.131/32 | Permit |
