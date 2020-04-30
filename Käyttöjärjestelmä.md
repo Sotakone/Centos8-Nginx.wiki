@@ -48,6 +48,6 @@ Opened ports tcp/10000 for WebMin.
 ```
 | Protocol | Source | Target | Rule |
 |---|---|---|---|
-| tcp 80 | any | 192.168.196.131/32 | Allow |
-| tcp 10000 | any | 192.168.196.131/32 | Allow |
+| tcp 80 | any | 192.168.196.131/32 | Permit |
+| tcp 10000 | any | 192.168.196.131/32 | Permit |
 
