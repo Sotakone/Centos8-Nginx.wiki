@@ -1,4 +1,4 @@
-# VSFTP
+# Very Secure FileTransferProtocol daemon
 
 Installed VSFTPD as an FTP-server
 
