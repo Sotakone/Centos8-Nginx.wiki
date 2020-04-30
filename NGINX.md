@@ -14,11 +14,6 @@ systemctl start nginx
 ```
 This will make Nginx start at system boot.
 
-## Firewall
-
-```
-dnf install firewall-config
-```
 
 
 
