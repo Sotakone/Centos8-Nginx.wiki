@@ -36,11 +36,11 @@ dnf install webmin
 
 ## Firewall
 
+Installed GUI into buildin-firewall.
 ```
 dnf install firewall-config
 ```
 
-Installed GUI into buildin-firewall.
 ```
 Opened ports 80 for web-server.
 
