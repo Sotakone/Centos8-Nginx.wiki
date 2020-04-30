@@ -42,7 +42,7 @@ dnf install firewall-config
 ```
 
 ```
-Opened ports 80 for web-server.
+Opened ports tcp/80 for web-server.
 
-Opened ports 10000 for WebMin.
+Opened ports tcp/10000 for WebMin.
 ```
