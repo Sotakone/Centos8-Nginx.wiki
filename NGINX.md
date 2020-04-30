@@ -1,4 +1,4 @@
-# NGINX asennus
+# NGINX 1.14 asennus
 
 Install the nginx package with:
 
@@ -13,6 +13,12 @@ systemctl enable nginx
 systemctl start nginx
 ```
 This will make Nginx start at system boot.
+
+## Firewall
+
+```
+dnf install firewall-config
+```
 
 
 
