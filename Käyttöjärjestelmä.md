@@ -39,5 +39,6 @@ dnf install webmin
 Installed GUI into buildin-firewall.
 
 Opened ports 80 for web-server.
+
 Opened ports 10000 for WebMin.
 
